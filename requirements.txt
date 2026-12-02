@@ -1,1 +1,2 @@
 Flask==3.1.1\nPyMySQL==1.1.1\n
+cryptography>=46.0.7 
